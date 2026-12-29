@@ -28,4 +28,4 @@ Open http://localhost:3000
 ## Deploy
 Import the GitHub repository in Vercel and click Deploy. No environment variables are needed.
 
-Live link: add your link here
+Live link: https://vercel.com/sejal-mandhan/sales-dashboard
